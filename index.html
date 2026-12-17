@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Broke to Boardroom</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#000;font-family:Trebuchet MS,Verdana,sans-serif;color:#fff}canvas{display:block}
+.box{position:fixed;background:rgba(15,22,32,.82);border-radius:10px;padding:10px 14px}
+#hud{top:10px;left:10px;line-height:1.5;min-width:200px}#hud b{font-size:24px;color:#7dff9a}
+#help{top:10px;right:10px;font-size:12px;line-height:1.6}
+#obj{top:10px;left:50%;transform:translateX(-50%);background:#ffd23f;color:#222;font-weight:bold;display:none;border-radius:20px}
+#prompt{bottom:60px;left:50%;transform:translateX(-50%);display:none;font-size:18px}
+#toast{bottom:110px;left:50%;transform:translateX(-50%);opacity:0;transition:opacity .3s;background:#1f7a3a}
+#phone{right:14px;bottom:14px;width:min(400px,94vw);max-height:80vh;overflow:auto;display:none;border:2px solid #3b82c4}
+#phone nav button{background:#24384d;border:0;color:#fff;padding:6px 9px;margin:0 2px 6px 0;border-radius:6px;cursor:pointer}
+#phone nav button.on{background:#3b82c4}
+#phone button.a{background:#3b82c4;border:0;color:#fff;padding:5px 10px;border-radius:6px;cursor:pointer}#phone button.r{background:#c4473b}
+#phone input{width:80px;padding:4px;border-radius:5px;border:0;margin:2px}
+#phone table{width:100%;border-collapse:collapse;font-size:13px}#phone td{padding:3px}
+.up{color:#7dff9a}.dn{color:#ff7d7d}
+#msg{top:50%;left:50%;transform:translate(-50%,-50%);display:none;width:min(420px,92vw);text-align:center;border:2px solid #ffd23f}
+#msg button{background:#ffd23f;border:0;padding:8px 18px;border-radius:6px;font-weight:bold;cursor:pointer}
+#start{position:fixed;inset:0;background:rgba(5,10,18,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;cursor:pointer}
+</style></head><body>
+<div id="hud" class="box"></div>
+<div id="help" class="box">WASD move &middot; Shift run &middot; drag/&larr;&rarr; camera<br>E interact &middot; Tab phone &middot; Esc close</div>
+<div id="obj" class="box"></div><div id="prompt" class="box"></div><div id="toast" class="box"></div>
+<div id="phone" class="box"></div><div id="msg" class="box"></div>
+<div id="start"><h1 style="font-size:38px;margin:0 0 8px">Broke to Boardroom</h1><p>You wake up with $60 and rent due Monday.<br>Work real shifts, learn the market, become the richest person in the city.<br><br><b>Click to wake up</b></p></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="core.js"></script>
+<script src="market.js"></script>
+<script src="rules.js"></script>
+<script src="time.js"></script>
+<script src="world.js"></script>
+<script src="jobs.js"></script>
+<script src="ui.js"></script>
+<script src="player.js"></script>
+<script src="city.js"></script>
+<script src="interiors.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/CopyShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/EffectComposer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/RenderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/ShaderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+<script src="graphics.js"></script>
+<script src="map.js"></script>
+<script src="life.js"></script>
+<script src="work.js"></script>
+</body></html>
