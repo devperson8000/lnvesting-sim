@@ -18,7 +18,7 @@ const C1=['#b5654a','#c9b99a','#6d8199','#8a9a7b','#a7a3b5'];
 for(const x of[-62,62])for(let z=-56;z<=56;z+=16)if(Math.abs(z)>12&&Math.abs(Math.abs(z)-28)>9)tower(x,z,12,10,rnd(6,18),pick(C1));
 for(let x=-32;x<=32;x+=16)for(const z of[-58,58])tower(x,z,12,10,rnd(8,24),pick(C1));
 /* street lamps and trees */
-for(let x=-42;x<=42;x+=12)for(const z of[-7.4,7.4]){if(x==18||x==30)continue;M(B(.15,3.6,.15),0x333333,x,1.8,z);M(new THREE.SphereGeometry(.3,8,6),0xfff1b0,x,3.7,z).material.emissive.set(0x806a20);
+for(let x=-42;x<=42;x+=12)for(const z of[-7.4,7.4]){if(x==18||x==30||x==-30)continue;M(B(.15,3.6,.15),0x333333,x,1.8,z);M(new THREE.SphereGeometry(.3,8,6),0xfff1b0,x,3.7,z).material.emissive.set(0x806a20);
 M(new THREE.ConeGeometry(.9,2.4,8),0x2f7a43,x+6,2,z<0?-24.2:24.2)}
 /* crossing with traffic light at x=-12 */
 for(let z=-3.6;z<4;z+=1.2)flat(3,.6,0xf2f2f2,-12,z,.07);
